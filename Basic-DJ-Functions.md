@@ -1,4 +1,4 @@
-These are some functions to get you started with a DJ bot. (A bot that you allow to DJ).
+**These are some functions to get you started with a DJ bot. (A bot that you allow to DJ).**
 
 `if (text.match(/^\*youcandj$/)) {
 		if (data.userid != "youruserid"){
@@ -8,8 +8,8 @@ These are some functions to get you started with a DJ bot. (A bot that you allow
 		}
 	}`
 
-This is the function that adds the DJ to the table using the command *youcandj
-Inversely, to remove your bot as a DJ, use the *nomoredj command:
+**This is the function that adds the DJ to the table using the command *youcandj**
+**Inversely, to remove your bot as a DJ, use the *nomoredj command:**
 
 `if (text.match(/^\*nomoredj$/)) {
 		if (data.userid != "youruserid"){
@@ -19,7 +19,7 @@ Inversely, to remove your bot as a DJ, use the *nomoredj command:
 		}
 	}`
 
-But that's not enough. How are you going to add songs? How about with *addsong
+**But that's not enough. How are you going to add songs? How about with *addsong**
 
 `if (text.match(/^\*addsong$/)) {
 			bot.roomInfo(true,function(data) {
@@ -29,10 +29,11 @@ But that's not enough. How are you going to add songs? How about with *addsong
 				bot.speak('Added '+newSongName+' to queue.');
 			});
 	}`
+
 Special note for this: rather than like adding it to a queue, this song will go to the top, not the bottom.
 Also, as of now, I know of no way to adjust the queue.
 
-And you can use *skip to skip the song
+**And you can use *skip to skip the song**
 
 `if (text.match(/^\*skip$/)) {
 		if (data.userid != "youruserid"){
@@ -42,6 +43,6 @@ And you can use *skip to skip the song
 		}
 	}`
 
-You may notice the 'youruserid' part floating in there. That is to ensure that only you can control the bot's DJ function.
+**You may notice the 'youruserid' part floating in there. That is to ensure that only you can control the bot's DJ function.**
 
 These scripts are from my bot, #Ringwold.
