@@ -13,7 +13,7 @@ if (text.match(/^\*youcandj$/)) {
 ```js
 if (text.match(/^\*nomoredj$/)) {
    if (data.userid != "youruserid") { bot.speak("You ain't my master.");     }
-   else                             { bot.remDj('4e66fdd0a3f751035b012b3f'); }
+   else                             { bot.remDj(USERID); }
 }
 ```
 
