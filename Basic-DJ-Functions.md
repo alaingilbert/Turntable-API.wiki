@@ -24,7 +24,7 @@ if (text.match(/^\*addsong$/)) {
    bot.roomInfo(true, function(data) {
       var newSong = data.room.metadata.current_song._id;
       var newSongName = songName = data.room.metadata.current_song.metadata.song;
-      bot.playlistAdd(false, newSong);
+      bot.playlistAdd(newSong);
       bot.speak('Added '+newSongName+' to queue.');
    });
 }
