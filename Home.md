@@ -6,4 +6,4 @@
 
 https://github.com/dnathe4th/Bus-Driver By [dnathe4th](https://github.com/dnathe4th)
 
-https://github.com/igreene/turntable.fm By [vin](https://github.com/vin) & [igreene](https://github.com/igreene)
+https://github.com/vin/turntable.fm By [vin](https://github.com/vin) & [igreene](https://github.com/igreene)
