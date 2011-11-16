@@ -1,8 +1,10 @@
-You have to create a facebook account for the bot (first).
+* You have to create a facebook account for the bot (first).
+* After, make sure you're able to go on turntable with that account.
+* When you're done, you have to find your auth/userid for this account.
+* [This bookmarklet](http://alaingilbert.github.com/Turntable-API/bookmarklet.html) give you those informations directly.
 
-After, make sure you're able to go on turntable with that account.
 
-When you're done, you have to find your auth/userid for this account.
+## Other way to do it:
 
 This link show you how to find them:
 
