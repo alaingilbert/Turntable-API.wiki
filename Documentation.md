@@ -39,7 +39,7 @@
 * addDj
 * remDj
 * stopSong
-* vote
+* [vote](https://github.com/alaingilbert/Turntable-API/wiki/vote)
 * [userAuthenticate](https://github.com/alaingilbert/Turntable-API/wiki/userAuthenticate)
 * [userInfo](https://github.com/alaingilbert/Turntable-API/wiki/userInfo)
 * [getFanOf](https://github.com/alaingilbert/Turntable-API/wiki/getFanOf)
