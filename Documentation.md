@@ -34,7 +34,7 @@
 * roomInfo
 * speak
 * bootUser
-* addModerator
+* [addModerator](https://github.com/alaingilbert/Turntable-API/wiki/addModerator)
 * [remModerator](https://github.com/alaingilbert/Turntable-API/wiki/remModerator)
 * [addDj](https://github.com/alaingilbert/Turntable-API/wiki/addDj)
 * [remDj](https://github.com/alaingilbert/Turntable-API/wiki/remDj)
