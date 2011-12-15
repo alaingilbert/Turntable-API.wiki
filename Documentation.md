@@ -42,7 +42,7 @@
 * vote
 * userAuthenticate
 * userInfo
-* getFanOf
+* [getFanOf](https://github.com/alaingilbert/Turntable-API/wiki/getFanOf)
 * [getProfile](https://github.com/alaingilbert/Turntable-API/wiki/getProfile)
 * [modifyProfile](https://github.com/alaingilbert/Turntable-API/wiki/modifyProfile)
 * [modifyLaptop](https://github.com/alaingilbert/Turntable-API/wiki/modifyLaptop)
