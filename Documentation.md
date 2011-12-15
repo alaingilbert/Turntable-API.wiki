@@ -33,7 +33,7 @@
 * roomDeregister
 * roomInfo
 * speak
-* bootUser
+* [bootUser](https://github.com/alaingilbert/Turntable-API/wiki/bootUser)
 * [addModerator](https://github.com/alaingilbert/Turntable-API/wiki/addModerator)
 * [remModerator](https://github.com/alaingilbert/Turntable-API/wiki/remModerator)
 * [addDj](https://github.com/alaingilbert/Turntable-API/wiki/addDj)
