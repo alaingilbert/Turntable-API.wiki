@@ -41,7 +41,7 @@
 * stopSong
 * vote
 * userAuthenticate
-* userInfo
+* [userInfo](https://github.com/alaingilbert/Turntable-API/wiki/userInfo)
 * [getFanOf](https://github.com/alaingilbert/Turntable-API/wiki/getFanOf)
 * [getProfile](https://github.com/alaingilbert/Turntable-API/wiki/getProfile)
 * [modifyProfile](https://github.com/alaingilbert/Turntable-API/wiki/modifyProfile)
