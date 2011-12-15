@@ -38,7 +38,7 @@ Also, as of now, I know of no way to adjust the queue.
 ```js
 if (text.match(/^\*skip$/)) {
    if (data.userid != "youruserid") { bot.speak("You ain't my master."); }
-   else                             { bot.stopSong();                    }
+   else                             { bot.skip();                        }
 }
 ```
 
