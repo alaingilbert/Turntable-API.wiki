@@ -40,6 +40,7 @@
 * [addDj](https://github.com/alaingilbert/Turntable-API/wiki/addDj)
 * [remDj](https://github.com/alaingilbert/Turntable-API/wiki/remDj)
 * [stopSong](https://github.com/alaingilbert/Turntable-API/wiki/stopSong)
+* [skip](https://github.com/alaingilbert/Turntable-API/wiki/skip)
 * [vote](https://github.com/alaingilbert/Turntable-API/wiki/vote)
 * [userAuthenticate](https://github.com/alaingilbert/Turntable-API/wiki/userAuthenticate)
 * [userInfo](https://github.com/alaingilbert/Turntable-API/wiki/userInfo)
