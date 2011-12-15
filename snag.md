@@ -6,7 +6,11 @@ Snag the song.
 
 This function will not add the song into the queue.
 
-#### Example
+#### Arguments
+
+* `callback` (optional)
+
+#### Examples
 
 ```js
 bot.snag();
