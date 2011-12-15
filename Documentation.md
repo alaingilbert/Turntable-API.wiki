@@ -31,7 +31,7 @@
 * remFavorite
 * roomRegister
 * roomDeregister
-* roomInfo
+* [roomInfo](https://github.com/alaingilbert/Turntable-API/wiki/roomInfo)
 * [speak](https://github.com/alaingilbert/Turntable-API/wiki/speak)
 * [bootUser](https://github.com/alaingilbert/Turntable-API/wiki/bootUser)
 * [addModerator](https://github.com/alaingilbert/Turntable-API/wiki/addModerator)
