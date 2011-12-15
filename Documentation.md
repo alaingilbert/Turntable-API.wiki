@@ -48,7 +48,7 @@
 * modifyLaptop
 * modifyName
 * setAvatar
-* becomeFan
+* [becomeFan](https://github.com/alaingilbert/Turntable-API/wiki/becomeFan)
 * [removeFan](https://github.com/alaingilbert/Turntable-API/wiki/removeFan)
 * [snag](https://github.com/alaingilbert/Turntable-API/wiki/snag)
 * [playlistAll](https://github.com/alaingilbert/Turntable-API/wiki/playlistAll)
