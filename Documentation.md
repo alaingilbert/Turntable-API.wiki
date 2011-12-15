@@ -49,7 +49,7 @@
 * modifyName
 * setAvatar
 * becomeFan
-* removeFan
+* [removeFan](https://github.com/alaingilbert/Turntable-API/wiki/removeFan)
 * [snag](https://github.com/alaingilbert/Turntable-API/wiki/snag)
 * [playlistAll](https://github.com/alaingilbert/Turntable-API/wiki/playlistAll)
 * [playlistAdd](https://github.com/alaingilbert/Turntable-API/wiki/playlistAdd)
