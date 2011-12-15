@@ -22,7 +22,7 @@
 
 ## Actions
 
-* tcpListen
+* [tcpListen](https://github.com/alaingilbert/Turntable-API/wiki/tcpListen)
 * [listen](https://github.com/alaingilbert/Turntable-API/wiki/listen)
 * [roomNow](https://github.com/alaingilbert/Turntable-API/wiki/roomNow)
 * [listRooms](https://github.com/alaingilbert/Turntable-API/wiki/listRooms)
