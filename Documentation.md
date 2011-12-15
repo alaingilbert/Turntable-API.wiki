@@ -25,7 +25,7 @@
 * tcpListen
 * listen
 * roomNow
-* listRooms
+* [listRooms](https://github.com/alaingilbert/Turntable-API/wiki/listRooms)
 * [getFavorites](https://github.com/alaingilbert/Turntable-API/wiki/getFavorites)
 * [addFavorite](https://github.com/alaingilbert/Turntable-API/wiki/addFavorite)
 * [remFavorite](https://github.com/alaingilbert/Turntable-API/wiki/remFavorite)
