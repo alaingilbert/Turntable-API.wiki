@@ -34,6 +34,7 @@
 * [roomInfo](https://github.com/alaingilbert/Turntable-API/wiki/roomInfo)
 * [speak](https://github.com/alaingilbert/Turntable-API/wiki/speak)
 * [bootUser](https://github.com/alaingilbert/Turntable-API/wiki/bootUser)
+* [boot](https://github.com/alaingilbert/Turntable-API/wiki/boot)
 * [addModerator](https://github.com/alaingilbert/Turntable-API/wiki/addModerator)
 * [remModerator](https://github.com/alaingilbert/Turntable-API/wiki/remModerator)
 * [addDj](https://github.com/alaingilbert/Turntable-API/wiki/addDj)
