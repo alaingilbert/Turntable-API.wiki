@@ -28,7 +28,7 @@
 * listRooms
 * getFavorites
 * addFavorite
-* remFavorite
+* [remFavorite](https://github.com/alaingilbert/Turntable-API/wiki/remFavorite)
 * [roomRegister](https://github.com/alaingilbert/Turntable-API/wiki/roomRegister)
 * [roomDeregister](https://github.com/alaingilbert/Turntable-API/wiki/roomDeregister)
 * [roomInfo](https://github.com/alaingilbert/Turntable-API/wiki/roomInfo)
