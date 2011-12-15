@@ -35,7 +35,7 @@
 * speak
 * bootUser
 * addModerator
-* remModerator
+* [remModerator](https://github.com/alaingilbert/Turntable-API/wiki/remModerator)
 * [addDj](https://github.com/alaingilbert/Turntable-API/wiki/addDj)
 * [remDj](https://github.com/alaingilbert/Turntable-API/wiki/remDj)
 * [stopSong](https://github.com/alaingilbert/Turntable-API/wiki/stopSong)
