@@ -50,7 +50,7 @@
 * setAvatar
 * becomeFan
 * removeFan
-* snag
+* [snag](https://github.com/alaingilbert/Turntable-API/wiki/snag)
 * [playlistAll](https://github.com/alaingilbert/Turntable-API/wiki/playlistAll)
 * [playlistAdd](https://github.com/alaingilbert/Turntable-API/wiki/playlistAdd)
 * [playlistRemove](https://github.com/alaingilbert/Turntable-API/wiki/playlistRemove)
