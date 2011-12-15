@@ -53,5 +53,5 @@
 * snag
 * playlistAll
 * playlistAdd
-* playlistRemove
+* [playlistRemove](https://github.com/alaingilbert/Turntable-API/wiki/playlistRemove)
 * [playlistReorder](https://github.com/alaingilbert/Turntable-API/wiki/playlistReorder)
