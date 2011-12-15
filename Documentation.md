@@ -46,7 +46,7 @@
 * getProfile
 * modifyProfile
 * modifyLaptop
-* modifyName
+* [modifyName](https://github.com/alaingilbert/Turntable-API/wiki/modifyName)
 * [setAvatar](https://github.com/alaingilbert/Turntable-API/wiki/setAvatar)
 * [becomeFan](https://github.com/alaingilbert/Turntable-API/wiki/becomeFan)
 * [removeFan](https://github.com/alaingilbert/Turntable-API/wiki/removeFan)
