@@ -54,4 +54,4 @@
 * playlistAll
 * playlistAdd
 * playlistRemove
-* playlistReorder
+* [playlistReorder](https://github.com/alaingilbert/Turntable-API/wiki/playlistReorder)
