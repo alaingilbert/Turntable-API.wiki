@@ -6,6 +6,8 @@
 
 https://github.com/swerner/PostRockAndBeyond By [swerner](https://github.com/swerner)
 
+https://github.com/mmattozzi/robodj By [mmattozzi](https://github.com/mmattozzi)
+
 https://github.com/anamorphism/ttfmbot By [anamorphism](https://github.com/anamorphism)
 
 https://github.com/vin/turntable.fm By [vin](https://github.com/vin) & [igreene](https://github.com/igreene)
