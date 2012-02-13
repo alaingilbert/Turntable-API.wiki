@@ -4,6 +4,8 @@
 
 ## Some bots created with ttapi.
 
+https://github.com/ZECTBynmo/woofus By [ZECTBynmo](https://github.com/ZECTBynmo/)
+
 https://github.com/atbrace/syzbot By [atbrace](https://github.com/atbrace/)
 
 https://github.com/sharedferret/Sparkle-Turntable-Bot By [sharedferret](https://github.com/sharedferret/)
