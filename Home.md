@@ -4,6 +4,8 @@
 
 ## Some bots created with ttapi.
 
+https://github.com/sharedferret/Sparkle-Turntable-Bot By [sharedferret](https://github.com/sharedferret/)
+
 https://github.com/swerner/PostRockAndBeyond By [swerner](https://github.com/swerner)
 
 https://github.com/mmattozzi/robodj By [mmattozzi](https://github.com/mmattozzi)
