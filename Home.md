@@ -19,3 +19,5 @@ https://github.com/anamorphism/ttfmbot By [anamorphism](https://github.com/anamo
 https://github.com/vin/turntable.fm By [vin](https://github.com/vin) & [igreene](https://github.com/igreene)
 
 https://github.com/dnathe4th/Bus-Driver By [dnathe4th](https://github.com/dnathe4th)
+
+https://github.com/jmslagle/ttbot By [jmslagle](https://github.com/jmslagle)
