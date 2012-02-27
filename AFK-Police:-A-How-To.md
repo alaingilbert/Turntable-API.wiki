@@ -5,10 +5,25 @@ You'll need to set up some objects. So somewhere near the top of your page,
 add something along these lines:
 
 ```js
-var lastSeen = {};
+var lastSeen = {}
+  , djs      = [];
 ```
 
 ## Step Two: Updating Idle
+This is what keeps our djs list up-to-date.
+
+```js
+bot.on('roomChanged', function (data) {
+   djs = data.room.metadata.djs;
+});
+bot.on('add_dj', function (data) {
+   djs.append(data.user[0].userid);
+});
+bot.on('rem_dj', function (data) {
+   djs.splice(djs.indexOf(data.user[0].userid), 1);
+});
+```
+
 This is what keeps track of the users idle time. It's just a simple function
 
 ```js
@@ -49,17 +64,13 @@ isAfk = function (userId, num) {
 This is a function that you'll need to add that will check the times against all the DJs. And then you're done:
 ```js
 afkCheck = function () {
-  var afkLimit = 10; //An Afk Limit of 10 minutes.
-  return bot.roomInfo(function (data) {
-    var dj, i, len, ref;
-    ref = data.room.metadata.djs; //Get the current DJs
-    for (i = 0, len = ref.length; i < len; i++) {
-      dj = ref[_i]; //Pick a DJ
+   var afkLimit = 10; //An Afk Limit of 10 minutes.
+   for (i = 0; i < djs.length; i++) {
+      dj = djs[i]; //Pick a DJ
       if (isAfk(dj, afkLimit)) { //if Dj is afk then
-        bot.remDj(dj); //remove them
+         bot.remDj(dj); //remove them
       }; 
-    };
-  });
+   };
 };
 setInterval(afkCheck, 5000) //This repeats the check every five seconds.
 ```
