@@ -28,7 +28,7 @@ This is what keeps track of the users idle time. It's just a simple function
 
 ```js
 justSaw = function (uid) {
-  return lastSeen[uid] = Date.now();
+   return lastSeen[uid] = Date.now();
 };
 ```
 
@@ -38,8 +38,8 @@ So, whenever you want to update your user add that line. For example:
 
 ```js
 bot.on('speak', function (data) {
-//your other code
-justSaw(data.userid);
+   //your other code
+   justSaw(data.userid);
 });
 ```
 
@@ -50,13 +50,13 @@ First, you'll need a function like this, to turn date.now into minutes ago, and 
 
 ```js
 isAfk = function (userId, num) {
- var last = lastSeen[userId];
- var age_ms = Date.now() - last;
- var age_m = Math.floor(age_ms / 1000 / 60);
- if (age_m >= num) {
-   return true;
- };
- return false;
+   var last = lastSeen[userId];
+   var age_ms = Date.now() - last;
+   var age_m = Math.floor(age_ms / 1000 / 60);
+   if (age_m >= num) {
+      return true;
+   };
+   return false;
 };
 ```
 
