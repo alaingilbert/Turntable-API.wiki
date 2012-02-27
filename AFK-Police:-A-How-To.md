@@ -49,13 +49,13 @@ isAfk = function (userId, num) {
 This is a function that you'll need to add that will check the times against all the DJs. And then you're done:
 ```js
 afkCheck = function () {
-  var afkLimit = 10; //An Afk Limit of 10.
+  var afkLimit = 10; //An Afk Limit of 10 minutes.
   return bot.roomInfo(function (data) {
     var dj, i, len, ref;
     ref = data.room.metadata.djs; //Get the current DJs
     for (i = 0, len = ref.length; i < len; i++) {
       dj = ref[_i]; //Pick a DJ
-      if (isAfk(dj, gotcha)) { //if Dj is afk then
+      if (isAfk(dj, afkLimit)) { //if Dj is afk then
         bot.remDj(dj); //remove them
       }; 
     };
