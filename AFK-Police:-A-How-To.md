@@ -17,7 +17,7 @@ bot.on('roomChanged', function (data) {
    djs = data.room.metadata.djs;
 });
 bot.on('add_dj', function (data) {
-   djs.append(data.user[0].userid);
+   djs.push(data.user[0].userid);
 });
 bot.on('rem_dj', function (data) {
    djs.splice(djs.indexOf(data.user[0].userid), 1);
