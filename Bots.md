@@ -2,6 +2,8 @@
 
 [hashtag-amy](https://github.com/yayramen/hashtag-amy) By [yayramen](https://github.com/yayramen/) & [Inumedia](https://github.com/Inumedia)
 
+[Houndbot](https://github.com/spinnatrac/Houndbot) By [https://github.com/Houndie/](https://github.com/Houndie/)
+
 [Woofus](https://github.com/ZECTBynmo/woofus) By [ZECTBynmo](https://github.com/ZECTBynmo/)
 
 [syzbot](https://github.com/atbrace/syzbot) By [atbrace](https://github.com/atbrace/)
