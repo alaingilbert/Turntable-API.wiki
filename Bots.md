@@ -1,5 +1,7 @@
 ##Some of the bots created with TTAPI
 
+[hashtag-amy](https://github.com/yayramen/hashtag-amy) By [yayramen](https://github.com/yayramen/) & [Inumedia](https://github.com/Inumedia)
+
 [Woofus](https://github.com/ZECTBynmo/woofus) By [ZECTBynmo](https://github.com/ZECTBynmo/)
 
 [syzbot](https://github.com/atbrace/syzbot) By [atbrace](https://github.com/atbrace/)
