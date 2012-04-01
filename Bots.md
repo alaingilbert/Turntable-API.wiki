@@ -21,3 +21,5 @@
 [Bus-Driver](https://github.com/dnathe4th/Bus-Driver) By [dnathe4th](https://github.com/dnathe4th)
 
 [ttbot](https://github.com/jmslagle/ttbot) By [jmslagle](https://github.com/jmslagle)
+
+[boombot](https://github.com/TerrordactylDesigns/boombot) By [TerrordactylDesigns](https://github.com/TerrordactylDesigns)
