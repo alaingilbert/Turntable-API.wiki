@@ -1,5 +1,7 @@
 ##Some of the bots created with TTAPI
 
+[JazzBot 5200](https://github.com/alexmizell/Turntable.fm-Bots) By [alexmizell](https://github.com/alexmizell)
+
 [hashtag-amy](https://github.com/yayramen/hashtag-amy) By [yayramen](https://github.com/yayramen/) & [Inumedia](https://github.com/Inumedia)
 
 [Houndbot](https://github.com/spinnatrac/Houndbot) By [Houndie](https://github.com/Houndie/)
