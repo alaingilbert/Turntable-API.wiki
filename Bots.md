@@ -2,6 +2,9 @@
 
 [cmbot](https://github.com/atomjack/cmbot) By [atomjack](https://github.com/atomjack)
 
+[Taco Bot](https://github.com/funkytaco/Turntable-API-Taco-Bot) By [funkytaco](https://github.com/funkytaco)
+
+
 [JazzBot 5200](https://github.com/alexmizell/Turntable.fm-Bots) By [alexmizell](https://github.com/alexmizell)
 
 [hashtag-amy](https://github.com/yayramen/hashtag-amy) By [yayramen](https://github.com/yayramen/) & [Inumedia](https://github.com/Inumedia)
