@@ -5,3 +5,4 @@
 ## Tutorials
 * [AFK Police: A How To](https://github.com/alaingilbert/Turntable-API/wiki/AFK-Police:-A-How-To)
 * [Basic DJ Functions](https://github.com/alaingilbert/Turntable-API/wiki/Basic-DJ-Functions)
+* [Running Multiple Bots with a Batch File] (https://github.com/alaingilbert/Turntable-API/wiki/Running-Multiple-Bots-with-a-Batch-File)
