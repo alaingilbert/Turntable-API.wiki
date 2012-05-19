@@ -3,7 +3,7 @@ If you have more than 1 bot running in different rooms and tired of node-ing eve
 MADE BY KATAZUI (100%), TWITTER -> KATAZUI, TURNTABLE ROOM -> http://tt.fm/katazuis_radio2
 
 
-DO NOT REMOVE THE CREDITS! Thanks.
+Give Credit, thanks! Thanks to alaingilbert too!
 
 ***
 
