@@ -2,6 +2,8 @@
 
 ### NodeJS
 
+[chillybot](https://github.com/samuri51/chillybot) By [samuri51](https://github.com/samuri51)
+
 [boombot](https://github.com/TerrordactylDesigns/boombot) By [TerrordactylDesigns](https://github.com/TerrordactylDesigns)
 
 [Bus-Driver](https://github.com/dnathe4th/Bus-Driver) By [dnathe4th](https://github.com/dnathe4th)
