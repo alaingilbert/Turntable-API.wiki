@@ -8,4 +8,5 @@
 * [Running Multiple Bots with a Batch File] (https://github.com/alaingilbert/Turntable-API/wiki/Running-Multiple-Bots-with-a-Batch-File)
 * [Randomizing the Playlist](https://github.com/alaingilbert/Turntable-API/wiki/Randomizing-the-Playlist)
 * [Adding a song to your playlist](https://github.com/alaingilbert/Turntable-API/wiki/Adding-a-song-to-your-playlist)
+* [Deleting a song from the playlist](https://github.com/alaingilbert/Turntable-API/wiki/Deleting-a-song-from-the-playlist)
 * [Limit songs per DJ](https://github.com/alaingilbert/Turntable-API/wiki/Limit-songs-per-DJ)
