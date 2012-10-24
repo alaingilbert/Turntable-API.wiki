@@ -5,7 +5,7 @@ MADE BY KATAZUI (100%), TWITTER -> KATAZUI, TURNTABLE ROOM -> http://tt.fm/kataz
 
 Give Credit, thanks! Thanks to alaingilbert too!
 
-edit: if (set cmd /k botname.bat) does not work for you try (start cmd /k botname.bat) instead.
+edit: if `set cmd /k botname.bat` does not work for you try `start cmd /k botname.bat` instead.
 
 ***
 
