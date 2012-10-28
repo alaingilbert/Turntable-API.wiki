@@ -10,3 +10,4 @@
 * [Adding a song to your playlist](https://github.com/alaingilbert/Turntable-API/wiki/Adding-a-song-to-your-playlist)
 * [Deleting a song from the playlist](https://github.com/alaingilbert/Turntable-API/wiki/Deleting-a-song-from-the-playlist)
 * [Limit songs per DJ](https://github.com/alaingilbert/Turntable-API/wiki/Limit-songs-per-DJ)
+* [Stuck Song Detection and Correction](https://github.com/alaingilbert/Turntable-API/wiki/Stuck-Song-Detection-and-Correction)
