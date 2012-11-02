@@ -36,6 +36,8 @@
 
 ### Python
 
+[LazySusan](https://github.com/bboe/LazySusan) By [bboe](https://github.com/bboe)
+
 [EE Bot](https://github.com/lemonsourkid/Early-Era-Bot) By [LemonSourKid](https://github.com/lemonsourkid)
 
 ### Ruby
