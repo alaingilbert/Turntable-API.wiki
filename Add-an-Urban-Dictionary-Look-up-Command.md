@@ -1,6 +1,4 @@
 Just something fun to spam up your chat ;-)
-<br>1. by B^Dub (aka DubbyTT) 11-2-2012
-<br>2. Thanks to :Pig: for the API URL!
 
 ***
 
@@ -55,4 +53,9 @@ bot.on('speak', function(data) {
   }
 
 }); 
+```
+
+```javascript
+by B^Dub (aka DubbyTT) 11-2-2012 "DubbyTT"+"@"+"gmail"+"."+"com"
+Thanks to :Pig: for the API URL!
 ```
