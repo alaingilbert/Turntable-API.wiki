@@ -47,3 +47,6 @@ bot.on('newsong', function (data){
 ```
 
 The only thing not shown is how the theUsersList[lastdj].name is implemented... this can be done numerous ways in the **registered** and **roomChanged** events.
+```javascript
+by B^Dub (aka DubbyTT) 10-28-2012 "DubbyTT"+"@"+"gmail"+"."+"com"
+```
