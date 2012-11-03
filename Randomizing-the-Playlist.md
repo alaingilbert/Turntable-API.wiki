@@ -2,7 +2,7 @@ You can randomize your playlist by doing the following:
 
 ```js
 bot.playlistAll(function(playlist) {
-  log.console("Playlist length: " + playlist.list.length);
+  console.log("Playlist length: " + playlist.list.length);
   var i = 0;
   var reorder = setInterval(function() {
     if (i <= playlist.list.length) {
