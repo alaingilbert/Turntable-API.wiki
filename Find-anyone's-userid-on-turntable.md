@@ -17,33 +17,3 @@ how it looks:
 /username 152151251515111
 
 
-```js
-bot.on('speak', function (data)
-{
-    var text = data.text;
-    if (text.match('/userid'))
-    {
-        var ban8 = data.text.slice(9);
-        var checkUser8 = bot.getUserId(ban8, function (data)
-        {
-            var userid56 = data.userid;
-            if (typeof (userid56) !== 'undefined')
-            {
-                bot.speak(userid56);
-            }
-            else
-            {
-                bot.speak('I\'m sorry that userid is undefined');
-            }
-        });
-    }
-    else if (text.match('/username'))
-    {
-        var ban50 = data.text.slice(10);
-        var tmp94 = bot.getProfile(ban50, function (data)
-        {
-            bot.speak(data.name);
-        });
-    }
-});
-```
