@@ -20,7 +20,7 @@ how it looks:
 bot.on('speak', function (data)
 {
     var text = data.text;
-    if (text.match('/userid'))
+    if (text.match(/^\/userid/))
     {
         var ban8 = data.text.slice(9);
         var checkUser8 = bot.getUserId(ban8, function (data)
@@ -36,7 +36,7 @@ bot.on('speak', function (data)
             }
         });
     }
-    else if (text.match('/username'))
+    else if (text.match(/^\/username/))
     {
         var ban50 = data.text.slice(10);
         var tmp94 = bot.getProfile(ban50, function (data)
