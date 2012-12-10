@@ -8,13 +8,19 @@ For the first command /userid:
 use a space and an @ symbol, or two spaces in between the persons name and the command. The name must be spelled exactly correct. The @ symbol is useful if they are in your room because turntable knows to autofill the name for you.
 
 how it looks:
-/userid @samuri51
+/userid @nacheese
+
+the output:
+4ef7a09c590ca23e2d0013c1
 
 For the second command /username:
 The number after it should be a valid userid and you need one space.
 
 how it looks:
-/username 152151251515111
+/username 4ef7a09c590ca23e2d0013c1
+
+the output:
+nacheese
 
 ```js
 bot.on('speak', function (data)
