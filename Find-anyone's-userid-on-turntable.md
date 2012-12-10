@@ -32,7 +32,7 @@ bot.on('speak', function (data)
             }
             else
             {
-                bot.speak('Please enter a valid name');
+                bot.speak('error, please enter a valid name');
             }
         });
     }
