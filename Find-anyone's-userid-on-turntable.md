@@ -1,0 +1,49 @@
+This is useful if you have a troll that joins your room and leaves before you can ban them. with their userid you can make sure that they stay away no matter what they change their name to.
+
+the second command /username is useful if you have a bunch of userid's laying around and you don't know who they belong to, just punch them into that and it'll show their name as long as they're a registered user of turntable.fm
+
+everything needed to make these two commands work is shown.
+
+For the first command /userid:
+use a space and an @ symbol, or two spaces in between the persons name and the command. The name must be spelled exactly correct. The @ symbol is useful if they are in your room because turntable knows to autofill the name for you.
+
+how it looks:
+/userid @samuri51
+
+For the second command /username:
+The number after it should be a valid userid and you need one space.
+
+how it looks:
+/username 152151251515111
+
+
+```js
+bot.on('speak', function (data)
+{
+    var text = data.text;
+    if (text.match('/userid'))
+    {
+        var ban8 = data.text.slice(9);
+        var checkUser8 = bot.getUserId(ban8, function (data)
+        {
+            var userid56 = data.userid;
+            if (typeof (userid56) !== 'undefined')
+            {
+                bot.speak(userid56);
+            }
+            else
+            {
+                bot.speak('I\'m sorry that userid is undefined');
+            }
+        });
+    }
+    else if (text.match('/username'))
+    {
+        var ban50 = data.text.slice(10);
+        var tmp94 = bot.getProfile(ban50, function (data)
+        {
+            bot.speak(data.name);
+        });
+    }
+});
+```
