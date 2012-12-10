@@ -29,9 +29,9 @@ bot.on('speak', function (data)
     if (text.match(/^\/userid/))
     {
         var ban8 = data.text.slice(9);
-        var checkUser8 = bot.getUserId(ban8, function (data)
+        var checkUser8 = bot.getUserId(ban8, function (data1)
         {
-            var userid56 = data.userid;
+            var userid56 = data1.userid;
             if (typeof (userid56) !== 'undefined')
             {
                 bot.speak(userid56);
@@ -45,9 +45,9 @@ bot.on('speak', function (data)
     else if (text.match(/^\/username/))
     {
         var ban50 = data.text.slice(10);
-        var tmp94 = bot.getProfile(ban50, function (data)
+        var tmp94 = bot.getProfile(ban50, function (data2)
         {
-            bot.speak(data.name);
+            bot.speak(data2.name);
         });
     }
 });
