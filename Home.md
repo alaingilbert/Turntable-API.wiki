@@ -12,3 +12,4 @@
 * [Limit songs per DJ](https://github.com/alaingilbert/Turntable-API/wiki/Limit-songs-per-DJ)
 * [Stuck Song Detection and Correction](https://github.com/alaingilbert/Turntable-API/wiki/Stuck-Song-Detection-and-Correction)
 * [Add an Urban Dictionary Look-up Command] (https://github.com/alaingilbert/Turntable-API/wiki/Add-an-Urban-Dictionary-Look-up-Command)
+* [Find anyone's userid on turntable] (https://github.com/alaingilbert/Turntable-API/wiki/Find-anyone's-userid-on-turntable)
