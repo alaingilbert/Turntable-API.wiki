@@ -32,7 +32,7 @@ bot.on('speak', function (data)
             }
             else
             {
-                bot.speak('I\'m sorry that userid is undefined');
+                
             }
         });
     }
