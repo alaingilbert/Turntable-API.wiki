@@ -1,25 +1,22 @@
-* You have to create a facebook account for the bot (first).
-* After, make sure you're able to go on turntable with that account.
-* When you're done, you have to find your auth/userid for this account.
-* [This bookmarklet](http://alaingilbert.github.com/Turntable-API/bookmarklet.html) give you those informations directly.
+## Using the bookmarklet
 
+* First, you must create a turntable.fm account using the online form or by logging in using Facebook or Twitter.
+* After, make sure you're able to login on turntable with that account.
+* When you're done, you will have to find your auth string and userid for the account.
+* [This bookmarklet](http://alaingilbert.github.com/Turntable-API/bookmarklet.html) will give you that information directly.
 
-## Other way to do it:
+## Manual Approach
 
-This link show you how to find them:
+You can also open a javascript terminal (Control + Shift + J (on Windows/Linux) or Command + Option + J (on Mac) on Chrome Browser) on the turntable.fm website, and type : `turntable.user.id` AND `turntable.user.auth`
 
-http://ttdashboard.com/authkey/
+## Getting the RoomID
 
-(You can also open a javascript terminal (Command+Option+J (on chrome)) on turntable website, and type : `turntable.user.id` OR `turntable.user.auth`)
-
-
-To find the roomId, go on a page like : turntable.fm/alaingilbert
-
-Look at the source code of the page (Cmmand+Option+U (mac) or Control+U (Win/linux))
-
-And you should find something like :
+1. Go on a page like : http://turntable.fm/alaingilbert
+2. Look at the source code of the page (Command + Option + U (Mac) or Control + U (Windows/Linux))
+3. Find something like:
 ```js
-TURNTABLE_ROOMID = '4e01710f14169c1c4400241f';
+TURNTABLE_ROOM = {roomid: '4dd926e1e8a6c4198c000803'};
+TURNTABLE_ROOM.shortcut = 'dubstep';
 ```
 
 
