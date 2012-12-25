@@ -4,6 +4,10 @@ This is handy for changing your bot to the new holiday avatars, if your bot has 
 
 http://jsfiddle.net/DubbyTT/mxQe6/
 
+Fullscreen w/o numbers is pretty cool:
+
+http://jsfiddle.net/DubbyTT/mxQe6/embedded/result/
+
 I periodically update this with the current maximum number of avatars, as TT.fm is always making new ones.
 
 ```javascript
