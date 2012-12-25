@@ -42,4 +42,4 @@
 
 ### Ruby
 
-None so far...
+[TurntableBot] (https://github.com/mrhazel/TurntableBot) By [MrHazel] (https://github.com/mrhazel)
