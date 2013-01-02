@@ -1,6 +1,7 @@
 Set up your bot, make it completely bug free, then remove any type of console output ( console outputs cause a  immediate failure as the server cannot handle any console requests) , so go ahead and // out all of those console.logs('');...
 --------------------------------------------------------------------------------------------------------------
 http://www.nodejitsu.com
+
 1. Sign up for nodejitsu... 
 2. From your node.js console type npm install jitsu
 3. Run the command from the console jitsu login 
