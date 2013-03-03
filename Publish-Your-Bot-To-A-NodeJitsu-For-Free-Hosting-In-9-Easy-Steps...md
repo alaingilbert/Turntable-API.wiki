@@ -5,7 +5,7 @@ http://www.nodejitsu.com
 1. Sign up for nodejitsu... 
 2. From your node.js console type npm install jitsu
 3. Run the command from the console jitsu login 
- Type in your login information, 
+ Type in your login information, If your a new user, the script will ask you to create new login information.
 4. Change your console directory to your .js code... (cd)
 5. Now... You need to add something to the very top of your .js script, this code will initialize your own server, as the drones that nodejitsu uses have to see a initialized server within 4 seconds of deploying, or you will return with a error such as http://pastebin.com/iL69G18j... But im going to show you how to avoid this... :D, just add this very simple code to the top of your script, require('net').createServer().listen()
 ... This will initialize the server on port 80, so the drones see a server initialized, and not throw a error at you...
