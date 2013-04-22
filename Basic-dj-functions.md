@@ -4,9 +4,14 @@ How to add super basic DJ functions to your bot.
 This bot will DJ when told to do so.
 ```js
 var Bot = require('ttapi');
+var AUTH   = 'xxxxxxxxxxxxxxxxxxxxxxxx';
+var USERID = 'xxxxxxxxxxxxxxxxxxxxxxxx';
+var ROOMID = 'xxxxxxxxxxxxxxxxxxxxxxxx';
+
 var bot = new Bot(AUTH, USERID, ROOMID);
 
 bot.on('speak', function (data) {
+  var text = data.text;
   if (text.match(/^\/go$/)) {
     // Bot gets on the DJ table (if there's a spot open) on /go command
     bot.addDj();
