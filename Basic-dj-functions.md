@@ -43,7 +43,7 @@ var bot = new Bot(AUTH, USERID, ROOMID);
 
 bot.on('roomChanged',  function (data) {
    bot.roomInfo(true, function(data) {
-   // Get the DJ count
+   // Get the DJ count upon entering the room
    var djcount = data.room.metadata.djcount;
    // If DJ count less than or equal to 1, get on decks 	
    if (djcount <= 1){
@@ -53,7 +53,7 @@ bot.on('roomChanged',  function (data) {
 });
 
 bot.on('newsong', function (data) {
-// Check if bot is the new DJ
+// Check if bot is the new DJ when new song begins
 var djid = data.room.metadata.current_song.djid;
 if (djid == USERID){
 imdjing = true;
@@ -74,7 +74,7 @@ getdownaftersong = false;
 });
 
 bot.on('add_dj', function (data) {
-  // Check the DJ count
+  // Check the DJ count when a new DJ steps up
   bot.roomInfo(true, function(data) {
   var djcount = data.room.metadata.djcount;
    // If there's enough DJ's now, bot steps down.	
@@ -90,7 +90,7 @@ bot.on('add_dj', function (data) {
 });
 
 bot.on('rem_dj', function (data) {
-  // Checks DJ count
+  // Checks DJ count when a DJ steps down
   bot.roomInfo(true, function(data) {
   var djcount = data.room.metadata.djcount;
     // If there aren't enough DJ's, bot steps up
