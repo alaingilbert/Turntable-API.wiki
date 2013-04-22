@@ -100,3 +100,5 @@ bot.on('rem_dj', function (data) {
   });
 });
 ```
+### Note
+It wouldn't be uncommon if your bot's song got stuck while it was DJing alone, so I'd also set a timer (song length plus about eight seconds) on the new song event (and clearing the timeout on each new song). If that timer ever goes off and "imdjing" is true, then have the bot skip.
