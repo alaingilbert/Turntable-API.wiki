@@ -10,8 +10,6 @@
 
 [cmbot](https://github.com/atomjack/cmbot) By [atomjack](https://github.com/atomjack)
 
-[VeggieBot] (https://github.com/Turntablelover/VeggieBot) by [Turntablelover] (https://github.com/Turntablelover)
-
 [hashtag-amy](https://github.com/yayramen/hashtag-amy) By [yayramen](https://github.com/yayramen/) & [Inumedia](https://github.com/Inumedia)
 
 [Houndbot](https://github.com/spinnatrac/Houndbot) By [Houndie](https://github.com/Houndie/)
