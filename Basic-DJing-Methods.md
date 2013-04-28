@@ -1,5 +1,5 @@
 Manual DJ:
-``
+```js
 var Bot = require('ttapi');
 var AUTH   = 'xxxxxxxxxxxxxxxxxxxxxxxx';
 var USERID = 'xxxxxxxxxxxxxxxxxxxxxxxx';
@@ -33,7 +33,7 @@ bot.on ('speak', function (data) {
 ``
 
 Auto DJ:
-``
+
 var Bot    = require('ttapi');
 var AUTH   = 'xxxxxxxxxxxxxxxxxxxxxxxx';
 var USERID = 'xxxxxxxxxxxxxxxxxxxxxxxx';
@@ -102,5 +102,4 @@ bot.roomInfo (true, function(data) {
   }
   });
   });
-
-``
+```
