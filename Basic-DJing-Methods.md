@@ -29,11 +29,10 @@ bot.on ('speak', function (data) {
   bot.snag();
   }
   });
-
-``
+```
 
 Auto DJ:
-
+```js
 var Bot    = require('ttapi');
 var AUTH   = 'xxxxxxxxxxxxxxxxxxxxxxxx';
 var USERID = 'xxxxxxxxxxxxxxxxxxxxxxxx';
