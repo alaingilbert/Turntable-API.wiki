@@ -32,6 +32,8 @@
 
 [turntable.fm](https://github.com/vin/turntable.fm) By [vin](https://github.com/vin) & [igreene](https://github.com/igreene)
 
+[Uglee](https://github.com/MikeWills/Uglee) By [MikeWills](https://github.com/MikeWills)
+
 [Woofus](https://github.com/ZECTBynmo/woofus) By [ZECTBynmo](https://github.com/ZECTBynmo/)
 
 ### Python
