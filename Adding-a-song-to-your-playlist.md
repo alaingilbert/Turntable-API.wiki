@@ -8,3 +8,15 @@ bot.playlistAll(function(playlist) {
 });
 bot.snag(); // This adds the heart you see on the interface
 ```
+
+leaving this method up... but i have been informed that turntable does not like the above method 
+because its resource intensive for them to pull the metadata up from the database.
+
+this method also works for adding a song to the end of your playlist... -1 is the same as adding
+to the end.
+
+```js
+//add to the end
+bot.playlistAdd(currentsong.id, -1); 
+bot.snag(); //gives the heart animation... is not reliant on whether or not the song is already in your play list
+```
