@@ -5,3 +5,8 @@ You cannot delete the currently playing song, however you can delete it after yo
         bot.playlistRemove(playlist.list.length - 1);
     });
 ```
+
+this is the new way of doing it
+```js
+bot.playlistRemove(-1); //removes from the end
+```
