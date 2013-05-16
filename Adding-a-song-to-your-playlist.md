@@ -9,7 +9,7 @@ bot.playlistAll(function(playlist) {
 bot.snag(); // This adds the heart you see on the interface
 ```
 
-leaving this method up... but i have been informed that turntable does not like the above method 
+leaving the above method up... but i have been informed that turntable does not like the above method 
 because its resource intensive for them to pull the metadata up from the database.
 
 this method also works for adding a song to the end of your playlist... -1 is the same as adding
