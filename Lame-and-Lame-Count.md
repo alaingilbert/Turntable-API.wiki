@@ -1,5 +1,6 @@
-```javascript
 Lame:
+```javascript
+
 
 /**
  * Automatically vote down on a song with "lame"!
@@ -22,8 +23,10 @@ bot.on('speak', function (data) {
     bot.vote('down');
   }
 });
+```
 
 Lame Count:
+```javascript
 
 /**
  * Automatically vote down on a song when 2 people say "lame"!
