@@ -19,7 +19,7 @@ bot.on('speak', function (data) {
   var text = data.text;
 
   // Any command with "lame" in it will work (ex: "lame","lame i beg you!!!",etc.)
-  if (text.match(/lame/)) {
+  if (text.match(/lame/i)) {
     bot.vote('down');
   }
 });
@@ -47,7 +47,7 @@ bot.on('speak', function (data) {
   var text = data.text;
 
   // Any command with "lame" in it will work (ex: "lame","lame i beg you!!!","lollamebaby", etc.)
-  if (text.match(/lame/)) {
+  if (text.match(/lame/i)) {
     lamecount += 1;
   }
 
