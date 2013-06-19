@@ -8,6 +8,8 @@
 
 [chillybot](https://github.com/samuri51/chillybot) By [samuri51](https://github.com/samuri51)
 
+[Clever (Cleverbot API)](https://github.com/DubbyTT/Clever) By [DubbyTT](https://github.com/DubbyTT)
+
 [cmbot](https://github.com/atomjack/cmbot) By [atomjack](https://github.com/atomjack)
 
 [hashtag-amy](https://github.com/yayramen/hashtag-amy) By [yayramen](https://github.com/yayramen/) & [Inumedia](https://github.com/Inumedia)
