@@ -15,3 +15,4 @@
 * [Find anyone's userid on turntable] (https://github.com/alaingilbert/Turntable-API/wiki/Find-anyone's-userid-on-turntable)
 * [Visual Avatar ID Lookup] (https://github.com/alaingilbert/Turntable-API/wiki/Visual-Avatar-ID-Lookup) by [DubbyTT](https://github.com/DubbyTT)
 * [Cleverbot API](https://github.com/DubbyTT/Clever) by [DubbyTT](https://github.com/DubbyTT)
+* [MonStar (bot process monitor)](https://github.com/DubbyTT/MonStar) by [DubbyTT](https://github.com/DubbyTT)
