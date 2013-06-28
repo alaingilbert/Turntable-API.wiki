@@ -36,6 +36,8 @@
 
 [Uglee](https://github.com/MikeWills/Uglee) By [MikeWills](https://github.com/MikeWills)
 
+[VeggieBot](https://github.com/Turntablelover/VeggieBot) By [Turntablelover](https://github.com/Turntablelover)
+
 [Woofus](https://github.com/ZECTBynmo/woofus) By [ZECTBynmo](https://github.com/ZECTBynmo/)
 
 ### Python
