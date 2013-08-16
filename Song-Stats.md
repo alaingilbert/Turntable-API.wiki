@@ -7,7 +7,7 @@ bot.on('endsong', function (data) {
   var up_votes = data.room.metadata.upvotes;
   var down_votes = data.room.metadata.downvotes;
   var listeners = data.room.metadata.listeners;
-  var snagCounter = data.room.metadata.snags;
+  var snagCounter = 0;
 
   bot.speak(song +" ( "+up_votes+" :+1: "+down_votes+" :-1: "+snagCounter+" <3 "+listeners+" :busts_in_silhouette: )");
 
