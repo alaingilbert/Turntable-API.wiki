@@ -6,7 +6,7 @@
 
 [Bus-Driver](https://github.com/dnathe4th/Bus-Driver) By [dnathe4th](https://github.com/dnathe4th)
 
-[chillybot](https://github.com/samuri51/chillybot) By [samuri51](https://github.com/samuri51)
+[chillybot](https://github.com/samuri51/chillybot) By [samuri51](https://github.com/samuri51) (working 3/5/21)
 
 [Clever (Cleverbot API)](https://github.com/DubbyTT/Clever) By [DubbyTT](https://github.com/DubbyTT)
 
